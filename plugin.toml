@@ -1,0 +1,27 @@
+id = "shamork.openidea-vs-theme"
+name = "Visual Studio Themes"
+version = "1.0.0"
+description = "Six Visual Studio-inspired light and dark themes for OpenIDEA: 2017/2019, 2022 and 2026."
+authors = ["shamork"]
+homepage = "https://github.com/shamork/openidea-vs-theme"
+license = "MIT"
+engines.openidea = "^1.0"
+categories = ["themes"]
+
+[[contributes.themes]]
+path = "themes/vs-2017-2019-dark.theme.json"
+
+[[contributes.themes]]
+path = "themes/vs-2017-2019-light.theme.json"
+
+[[contributes.themes]]
+path = "themes/vs-2022-dark.theme.json"
+
+[[contributes.themes]]
+path = "themes/vs-2022-light.theme.json"
+
+[[contributes.themes]]
+path = "themes/vs-2026-dark.theme.json"
+
+[[contributes.themes]]
+path = "themes/vs-2026-light.theme.json"
