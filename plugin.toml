@@ -1,6 +1,6 @@
 id = "shamork.openidea-vs-theme"
 name = "Visual Studio Themes"
-version = "1.0.0"
+version = "1.0.1"
 description = "Six Visual Studio-inspired light and dark themes for OpenIDEA: 2017/2019, 2022 and 2026."
 authors = ["shamork"]
 homepage = "https://github.com/shamork/openidea-vs-theme"

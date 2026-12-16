@@ -110,7 +110,7 @@
     "--syn-doc-markup": "#007500",
     "--vcs-added": "#007500",
     "--syn-number": "#098053",
-    "--syn-constant": "#098053",
+    "--syn-constant": "#001080",
     "--syn-decorator": "#af00db",
     "--syn-escape": "#af00db",
     "--syn-keyword-arg": "#af00db",
